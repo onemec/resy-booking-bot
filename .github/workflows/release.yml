@@ -19,7 +19,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: coursier/cache-action@v6
+      - uses: coursier/cache-action@v9
       - uses: auto-it/setup-auto@v1
 
       - name: Create Release
