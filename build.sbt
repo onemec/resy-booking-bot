@@ -1,6 +1,6 @@
 name := "resy-booking-bot"
 
-scalaVersion := "2.13.14"
+scalaVersion := "3.10.1"
 
 ThisBuild / scalafixDependencies ++= Seq(
   "com.github.vovapolu" %% "scaluzzi"         % "0.1.23",
